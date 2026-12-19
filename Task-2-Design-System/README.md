@@ -27,3 +27,14 @@ A reusable design system created in Figma for the Fintech Mobile Wallet App.
 - UI/UX Design
 - Auto Layout
 - Component Libraries
+
+## 📸 Design System Screenshots
+
+### Foundations
+![Design System Foundations](Design%20System%20Foundations%20.png)
+
+### Components
+![Design System Components](Design%20System%20Components.png)
+
+### Preview
+![Design System Preview](Design%20System%20Preview.png)
