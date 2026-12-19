@@ -20,3 +20,20 @@ A mobile wallet application redesign created in Figma, focusing on clear financi
 - UI/UX Design
 - Auto Layout
 - Prototyping
+
+## 📸 Screenshots
+
+### Home Screen
+![Home Screen](Home%20Screen.png)
+
+### Send Money Screen
+![Send Money Screen](Send%20Money%20Screen.png)
+
+### Add Money Screen
+![Add Money Screen](Add%20Money%20screen.png)
+
+### Cards Screen
+![Cards Screen](Cards%20screen.png)
+
+### Transfer Successful Screen
+![Transfer Successful Screen](Transfer%20Successful%20Screen.png)
